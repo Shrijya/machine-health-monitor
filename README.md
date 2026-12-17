@@ -4,8 +4,8 @@ Rishabh iTech Internship 2026 - Assessment project A10.
 
 > ⚠️ **All data in this project is SIMULATED.** No real machine data is used.
 
-**Live demo:** _paste your Streamlit link here_
-**Demo video (3 min):** _paste link here_
+**Live demo:** https://machine-health-monitor-kdhyq6kbvg34aj4hvb8pcs.streamlit.app/
+**Demo video (3 min):** https://drive.google.com/file/d/1MILkEpzY_-FlffPv0SMZ3IxgKlY9K4hG/view?usp=sharing
 
 ## What it does
 - Simulates hourly temperature, vibration and runtime for **5 machines over 30 days**.
@@ -65,7 +65,7 @@ _Edit this before submitting, honestly:_ I used Claude (Anthropic) to help gener
 structure and explanations. I reviewed, ran and tested the code, and I can explain every part of it.
 
 ## Project structure
-```
+
 app.py                  Streamlit dashboard
 src/config.py           All settings
 src/generate_data.py    Simulated data + planted faults + answer key
@@ -74,4 +74,4 @@ src/health.py           Health score
 src/alerts.py           Alert list + answer-key validation
 tests/test_pipeline.py  7 tests
 data/                   Generated CSVs
-```
+
