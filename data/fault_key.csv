@@ -1,0 +1,4 @@
+machine_id,signal,start_day,end_day,fault,fault_start,fault_end,data_source
+M2,vibration_mm_s,18,30,Bearing wear: vibration drifts up gradually,2026-11-19,2026-12-01,SIMULATED
+M4,temperature_c,24,30,Cooling failure: temperature jumps and stays high,2026-11-25,2026-12-01,SIMULATED
+M5,runtime_min,26,30,Intermittent stoppages: machine stops during shift,2026-11-27,2026-12-01,SIMULATED
